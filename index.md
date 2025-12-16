@@ -370,7 +370,7 @@ also software libraries, mathematical theories (notation), etc.
 - [Notation as a tool of thought](https://www.eecg.utoronto.ca/~jzhu/csc326/readings/iverson.pdf) (Iverson 1979)
 - [Cognitive Dimensions of Notations](https://www.cl.cam.ac.uk/~afb21/CognitiveDimensions/papers/Green1989.pdf) (Green 1989)
 - [Human Language Interface](https://felleisen.org/matthias/Presentations/Mexico.ppt) (Felleisen 2003)
-- [Good Ideas, Through the Looking Glass](https://www.cl.cam.ac.uk/~afb21/CognitiveDimensions/papers/Green1989.pdf) (Wirth 2006)
+- [Good Ideas, Through the Looking Glass](https://people.inf.ethz.ch/wirth/Articles/GoodIdeas.pdf) (Wirth 2006)
 
 ## But little research on syntax itself
 
